@@ -1,0 +1,19 @@
+{
+  "name": "actually-good-qa",
+  "version": "0.1.0",
+  "description": "Portable exploratory QA tester skills in the Rapid Software Testing and context-driven tradition: charter, probe realistically, verify evidence sceptically, report honestly, and reflect.",
+  "author": {
+    "name": "Yanqing Cheng"
+  },
+  "homepage": "https://github.com/tollens-ai/actually-good-qa-skills",
+  "license": "MIT",
+  "keywords": [
+    "qa",
+    "exploratory-testing",
+    "software-testing",
+    "rapid-software-testing",
+    "sbtm",
+    "quality-assurance",
+    "skills"
+  ]
+}

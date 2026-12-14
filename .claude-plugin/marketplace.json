@@ -1,0 +1,14 @@
+{
+  "name": "tollens-actually-good-qa",
+  "description": "Tollens Claude Code plugin for exploratory QA testing sessions.",
+  "owner": {
+    "name": "Tollens"
+  },
+  "plugins": [
+    {
+      "name": "actually-good-qa",
+      "source": ".",
+      "description": "Portable exploratory QA tester skills: charter, realistic exploration, sceptical evidence review, story-first reporting, and session retros."
+    }
+  ]
+}
